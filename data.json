@@ -1,0 +1,11 @@
+[
+  {
+    "status_param": "available"
+  },
+  {
+    "status_param": "pending"
+  },
+  {
+    "status_param": "sold"
+  }
+]
